@@ -1,16 +1,16 @@
 # Carina Tasks for desktop
 
-*Version 1.2.0 · Windows, Linux, and any computer with Java 21 · Carina Apps*
+*Version 1.2.1 · Windows, Linux, and any computer with Java 21 · Carina Apps*
 
-Carina Tasks for desktop works with the Android app. You can add, edit, complete and delete tasks, with due dates, priorities and checklists. Optional Sync (a Carina Pro feature, off by default) keeps the two in step through your own Google Drive. Your tasks are encrypted on the device with a passphrase only you know, then saved to a hidden folder in your Drive. Carina Apps has no servers and never sees them.
+Carina Tasks for desktop works with the Android app. It has the same three views as the phone: a list, a Kanban **Board** (drag cards between your columns, and add, rename or reorder columns) and a **Calendar** (month, week and agenda, with drag to reschedule). You can add, edit, complete and delete tasks, with due dates, times, reminders, repeats, priorities and checklists, and search and manage your lists. Optional Sync (a Carina Pro feature, off by default) keeps the two in step through your own Google Drive. Your tasks are encrypted on the device with a passphrase only you know, then saved to a hidden folder in your Drive. Carina Apps has no servers and never sees them.
 
 ## Download
 
-- **[Windows, portable zip](https://github.com/younggraphix/carina-apps/releases/download/v1.2.0-desktop/CarinaTasks-1.2.0-windows-x64-portable.zip)** (about 114 MB). Unzip it anywhere, for example into Documents, and double-click `CarinaTasks.exe`. No installer and no admin rights are needed. Your tasks are stored in `%APPDATA%\CarinaTasks`.
-- **[Linux, .deb](https://github.com/younggraphix/carina-apps/releases/download/v1.2.0-desktop/carina-tasks_1.2.0_amd64.deb)** (about 95 MB). For Debian 13 or Ubuntu 24.04 and newer. Then run: `sudo apt install ./carina-tasks_1.2.0_amd64.deb`
-- **[Java jar](https://github.com/younggraphix/carina-apps/releases/download/v1.2.0-desktop/CarinaTasks-1.2.0-all.jar)** (about 122 MB). On any computer with Java 21: `java -jar CarinaTasks-1.2.0-all.jar`
+- **[Windows, portable zip](https://github.com/younggraphix/carina-apps/releases/download/v1.2.1-desktop/CarinaTasks-1.2.1-windows-x64-portable.zip)** (about 114 MB). Unzip it anywhere, for example into Documents, and double-click `CarinaTasks.exe`. No installer and no admin rights are needed. Your tasks are stored in `%APPDATA%\CarinaTasks`.
+- **[Linux, .deb](https://github.com/younggraphix/carina-apps/releases/download/v1.2.1-desktop/carina-tasks_1.2.1_amd64.deb)** (about 95 MB). For Debian 13 or Ubuntu 24.04 and newer. Then run: `sudo apt install ./carina-tasks_1.2.1_amd64.deb`
+- **[Java jar](https://github.com/younggraphix/carina-apps/releases/download/v1.2.1-desktop/CarinaTasks-1.2.1-all.jar)** (about 122 MB). On any computer with Java 21: `java -jar CarinaTasks-1.2.1-all.jar`
 
-All three files are also on the [v1.2.0-desktop release](https://github.com/younggraphix/carina-apps/releases/tag/v1.2.0-desktop) page. This is a prototype.
+All three files are also on the [v1.2.1-desktop release](https://github.com/younggraphix/carina-apps/releases/tag/v1.2.1-desktop) page. This is a prototype.
 
 ## Windows SmartScreen
 
