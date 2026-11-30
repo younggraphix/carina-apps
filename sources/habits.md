@@ -1,50 +1,65 @@
 # Carina Habits — Privacy Policy
 
-_Last updated: November 26, 2026_
+*Effective November 29, 2026 · App: Carina Habits (com.carina.habits) · Developer: Carina Apps*
 
-Carina Habits is published by **Carina Apps**. This policy explains how the app handles your information.
+Carina Habits is a habit tracker. It works on your phone, and optionally on a computer, without a Carina account.
 
 ## The short version
 
-**Carina Habits does not collect, share, or sell any data.** Everything you enter stays on your phone. The only network use is Google Play Billing for the optional Pro purchase.
+**Carina Habits does not collect, store on a server, share, or sell any personal data.** There are no Carina accounts, no ads, no analytics and no tracking. Carina Apps has no servers and cannot read your habits.
 
-## What the app stores, and where
+Your habits stay on your device unless you turn on **Sync**, which is optional, off by default, and available with Carina Pro. If you turn it on, the app first encrypts your habits on the device with a passphrase only you know, then saves that encrypted copy to a place you choose: a hidden folder in your own Google Drive, or a file you pick. Internet is used by Google Play for the optional Pro purchase and, if Sync is on and you chose Google Drive, to upload and download that encrypted file.
 
-- Your habits, check-ins, reminder times and settings are saved **only on your device**, in the app's private storage.
-- The app **never sends your habits or anything else off your device**. Its Internet permission is added by Google Play Billing and is used only for the optional Pro purchase.
-- There are **no ads, no analytics, no crash reporting, and no third-party SDKs** that collect data.
-- There is **no account**. We don't know who you are.
+## What stays on your device
+
+- **Your habits, check-ins, reminder times and settings** are stored locally in the app's private storage on your device (or, for the desktop app, in its data folder on your computer).
+- Unless you turn on Sync, this data never leaves your device through the app. The app doesn't send it to Carina Apps or anyone else.
+- **Export and import** happen only when you choose them. You pick where the JSON file is saved (or which file to read) with the system file picker. Carina Apps never sees those files. Where they go afterwards is up to you and that service.
+- If you use Android's own device backup, Android may include the app's local data in your personal backup under your Google account settings. Sync settings, including your passphrase, are left out of that backup. Carina Apps has no access to the backup.
+- Delete habits in the app, clear the app's storage, or uninstall the app to remove the copy on that device.
 
 ## Optional Pro purchase (Google Play Billing)
 
 Carina Habits is free to use. An optional one-time Carina Pro upgrade is sold through Google Play. When you buy or restore Pro, **Google Play Billing** handles the purchase: Google processes the payment and keeps your payment details and purchase record under the [Google Privacy Policy](https://policies.google.com/privacy). The app only asks Google Play whether Pro has been bought, and saves a yes/no on your device so Pro keeps working offline.
 
-This is the only reason the app has the Internet permission (Google Play Billing adds it). The app itself collects no data and never sends your content anywhere. Carina Apps never receives your card or payment details. Google Play gives us the standard order record for a sale (such as the order number, date, price and country), as it does for every Play purchase.
+Google Play Billing is why the Android app has the Internet permission even when Sync is off. Carina Apps never receives your card or payment details. Google Play gives us the standard order record for a sale (such as the order number, date, price and country), as it does for every Play purchase.
 
-## Exports and backups
+## Sync (optional, Carina Pro)
 
-- **Export JSON** writes a file to a location you choose (for example your Downloads folder or a cloud drive you pick). After that, the file is yours, and whatever service you saved it to handles it under its own policy.
-- **Import JSON** reads only the file you pick.
-- If you have Android's own device backup turned on, Android may include the app's data in your Google backup. Google handles that backup; Carina Apps never sees it. You can turn it off in your phone's settings.
+Sync is off by default. If you have Carina Pro, you can turn it on in Settings to keep data in sync between the Android app and Carina Habits for desktop. This policy covers both. Carina Apps has no servers and never sees your data.
+
+**What is synced.** Your habits, schedules, check-ins, streaks, reminder times, archive state and notes on a habit. Appearance settings such as theme and accent stay on each device and are not synced. Your passphrase stays on each device; it is never uploaded.
+
+**How it is encrypted.** Before anything is saved off the device, the app encrypts it on the device with AES-256-GCM. The encryption key is derived from a passphrase only you choose. Without that passphrase, the synced copy cannot be read. Carina Apps cannot decrypt it. If you forget the passphrase, the synced copy cannot be unlocked; your data still remains on each device until you delete it there.
+
+**Where it goes.** You choose one of two places:
+
+- **Your own Google Drive.** The encrypted file is saved in a hidden app folder in your Google account that only Carina Habits can see. The app asks Google only for the `drive.appdata` scope: it can create, read, update and delete its own configuration data in that hidden folder. It cannot see, read or change any of your other Drive files. Sign-in is handled by Google under the [Google Privacy Policy](https://policies.google.com/privacy). Carina Apps does not get a Carina account and does not receive your Google password.
+- **A file or folder you pick.** For example a file in a folder that Google Drive for desktop, Dropbox or another service already keeps in sync. The app writes the same encrypted file to the location you choose. What happens to that file afterwards is covered by that service's policy.
+
+**How to turn Sync off and delete the synced copy.**
+
+- Turn Sync off in Settings. The app will stop uploading.
+- Your data remains on each device until you delete it there, clear the app's storage, or uninstall the app.
+- If you used Google Drive: in Drive, go to Settings → Manage apps → Carina Habits → Delete hidden app data. You can also revoke the app's access in your Google Account under Security → Third-party access.
+- If you used a file you picked: delete that file in the folder you chose.
 
 ## Permissions
 
-- **Notifications**: to show the habit reminders you set up. Optional.
-- **Alarms & reminders (exact alarms)**: so reminders arrive at the exact time you chose. Optional; without it reminders may be a few minutes late.
-- **Run at startup**: to set your reminders again after your phone restarts.
-- **Internet and Google Play billing**: added by Google Play Billing, used only for the optional Pro purchase.
+- **Internet:** added by Google Play Billing, used to process and check the optional Pro purchase. If you turn on Google Drive sync, the app also uses it to upload and download the encrypted sync file in your Drive.
+- **Notifications:** to show the habit reminders you set. You can turn them off at any time in Android settings.
+- **Alarms & reminders (exact alarms):** optional. It lets reminders arrive at the exact minute. Without it, reminders can arrive a few minutes late.
+- **Run at startup:** so your reminders are set again after the phone restarts.
+
+The app does not access your contacts, location, camera, calendar, files (other than a backup, import or sync file you pick) or any other app's data.
 
 ## Children
 
-The app doesn't collect personal information from anyone, including children.
-
-## Deleting your data
-
-Delete habits in the app, clear the app's storage in Android Settings, or uninstall the app. All data is removed from your device.
+The app collects no data from anyone, including children. It is not directed at children.
 
 ## Changes
 
-If this policy changes, the new version will be posted here with a new date.
+If this policy changes, the updated version will be published at this address with a new effective date.
 
 ## Contact
 
