@@ -1,16 +1,16 @@
 # Carina Budget for desktop
 
-*Version 1.2.3 · Windows, Linux, and any computer with Java 17 or later · Carina Apps*
+*Version 1.2.4 · Windows, Linux, and any computer with Java 17 or later · Carina Apps*
 
-Carina Budget for desktop works with the Android app. You can add expenses and income, import a bank or card statement, see this month's spending by category against your budgets (filter by category, and compare totals with last month), manage categories and monthly budgets, and set up monthly repeats such as rent or bills. Optional Sync (a Carina Pro feature, off by default) keeps the two in step through your own Google Drive. Your budget data is encrypted on the device with a passphrase only you know, then saved to a hidden folder in your Drive. Carina Apps has no servers and never sees it.
+Carina Budget for desktop works with the Android app. You can add expenses and income, import a bank or card statement, see this month's spending by category against your budgets (filter by category, and compare totals with last month), manage categories and monthly budgets, and set up monthly repeats such as rent or bills. Statement import is part of Carina Budget Pro: unlock Pro once on your phone (a one-time purchase, no subscription), then set up Sync; after a successful sync, import is available on the computer too, including later when you're offline. Optional Sync (also a Carina Pro feature, off by default) keeps the two in step through your own Google Drive. Your budget data is encrypted on the device with a passphrase only you know, then saved to a hidden folder in your Drive. Carina Apps has no servers and never sees it.
 
 ## Download
 
-- **[Windows, portable zip](https://github.com/younggraphix/carina-apps/releases/download/v1.2.3-budget-desktop/CarinaBudget-1.2.3-windows-x64-portable.zip)** (about 111 MB). Unzip it anywhere, for example into Documents, and double-click `CarinaBudget.exe`. No installer and no admin rights are needed. Your data is stored in `%APPDATA%\CarinaBudget`.
-- **[Linux, .deb](https://github.com/younggraphix/carina-apps/releases/download/v1.2.3-budget-desktop/carina-budget_1.2.3_amd64.deb)** (about 93 MB). For Debian 13 or Ubuntu 24.04 and newer. Then run: `sudo apt install ./carina-budget_1.2.3_amd64.deb`
-- **[Java jar](https://github.com/younggraphix/carina-apps/releases/download/v1.2.3-budget-desktop/CarinaBudget-1.2.3-all.jar)** (about 119 MB). On any computer with Java 17 or later: `java -jar CarinaBudget-1.2.3-all.jar`
+- **[Windows, portable zip](https://github.com/younggraphix/carina-apps/releases/download/v1.2.4-budget-desktop/CarinaBudget-1.2.4-windows-x64-portable.zip)** (about 111 MB). Unzip it anywhere, for example into Documents, and double-click `CarinaBudget.exe`. No installer and no admin rights are needed. Your data is stored in `%APPDATA%\CarinaBudget`.
+- **[Linux, .deb](https://github.com/younggraphix/carina-apps/releases/download/v1.2.4-budget-desktop/carina-budget_1.2.4_amd64.deb)** (about 93 MB). For Debian 13 or Ubuntu 24.04 and newer. Then run: `sudo apt install ./carina-budget_1.2.4_amd64.deb`
+- **[Java jar](https://github.com/younggraphix/carina-apps/releases/download/v1.2.4-budget-desktop/CarinaBudget-1.2.4-all.jar)** (about 119 MB). On any computer with Java 17 or later: `java -jar CarinaBudget-1.2.4-all.jar`
 
-All three files are also on the [v1.2.3-budget-desktop release](https://github.com/younggraphix/carina-apps/releases/tag/v1.2.3-budget-desktop) page. This is a prototype.
+All three files are also on the [v1.2.4-budget-desktop release](https://github.com/younggraphix/carina-apps/releases/tag/v1.2.4-budget-desktop) page. This is a prototype.
 
 ## Windows SmartScreen
 
