@@ -29,6 +29,6 @@ You can also skip Google sign-in and sync through a shared file or folder, for e
 
 ## Privacy
 
-Sync is optional, off by default, and uses only the `drive.appdata` Google scope: the app can see its own hidden folder, not the rest of your Drive. To turn it off, switch Sync off in Settings. To delete the Drive copy, go to Drive → Settings → Manage apps → Carina Notes → Delete hidden app data. The [privacy policy](https://younggraphix.github.io/carina-apps/privacy/notes/) has the full details.
+Sync is optional, off by default, and uses only the `drive.appdata` Google scope: the app can see its own hidden folder, not the rest of your Drive. To turn it off, switch Sync off in Settings. To delete the Drive copy, go to Drive → Settings → Manage apps → Carina Notes → Delete hidden app data. The [privacy policy](https://carina.younggraphix.com/privacy/notes/) has the full details.
 
 Questions: austin@younggraphix.com

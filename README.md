@@ -1,6 +1,6 @@
 # Carina Apps
 
-Public website and privacy policies for [Carina Apps](https://younggraphix.github.io/carina-apps/), including [Carina Tasks for desktop](https://younggraphix.github.io/carina-apps/desktop/tasks/).
+Public website and privacy policies for [Carina Apps](https://carina.younggraphix.com/), including [Carina Tasks for desktop](https://carina.younggraphix.com/desktop/tasks/).
 
 GitHub Pages is served from the `main` branch (root). The site is static HTML — `.nojekyll` is present so GitHub does not run Jekyll.
 
@@ -10,7 +10,7 @@ The live site lists every app and links to its policy under `/privacy/<app>/`. D
 
 **Do not remove or rename `privacy-policy.html` at the repository root.** That file is the Lift Tracker policy already used on Google Play:
 
-https://younggraphix.github.io/carina-apps/privacy-policy.html
+https://carina.younggraphix.com/privacy-policy.html
 
 Carina Launcher’s Play listing currently uses a separate hosted copy that should also stay up:
 
