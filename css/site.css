@@ -162,6 +162,14 @@ strong { font-weight: 650; }
 }
 .features h3 { margin: 0 0 0.4em; color: var(--accent); }
 .features ul { margin: 0 0 0.8em; }
+.shots.desktop { grid-template-columns: 1fr; gap: 22px; }
+.shots.phone { grid-template-columns: repeat(3, 1fr); }
+.btn.soon { background: var(--surface-2); color: var(--muted); border: 1px solid var(--line); cursor: default; }
+.btn.soon:hover { filter: none; }
+.btn.secondary { background: transparent; color: var(--accent); border: 1px solid var(--accent-dim); }
+@media (max-width: 520px) {
+  .shots.phone { grid-template-columns: repeat(2, 1fr); }
+}
 @media (max-width: 520px) {
   .app-hero { gap: 16px; }
   .app-hero img.icon { width: 72px; height: 72px; border-radius: 17px; }
